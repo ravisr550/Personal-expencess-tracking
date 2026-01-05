@@ -1,0 +1,92 @@
+Personal Expense Tracker
+
+ Project Title
+Personal Expense Tracker – A Python Mini Project for Managing Daily Expenses**
+
+ Description
+The Personal Expense Tracker is a simple, menu-driven, console-based Python application created to help students and individuals keep track of their daily spending. Many people spend money every day without realizing how quickly small expenses add up. This project helps users record each expense, group them into categories, and understand their overall spending habits.
+
+The application is especially useful for college students who receive limited allowances and want to avoid overspending. By maintaining a clear record of expenses, users can make smarter financial decisions and plan their budget more effectively.
+
+ Real-World Problem Addressed
+Managing money is a common challenge, particularly for students and young professionals. Some common problems include:
+- Losing track of daily expenses
+- Overspending on food, shopping, or entertainment
+- No clear monthly budget planning
+- Difficulty understanding where money is being spent
+- No proper record to review expenses later
+
+This project provides a practical and easy solution by digitally recording expenses and giving clear summaries of spending patterns.
+
+ Features
+- Add daily expenses with date, category, description, and amount
+- View all recorded expenses with total spending
+- Get category-wise expense summaries
+- Search expenses by date, category, or description
+- View monthly spending reports
+- Set a monthly budget and receive warnings when exceeded
+- Identify top spending categories
+- Delete incorrect or unnecessary records
+- Automatically save and load data using an Excel file
+
+ Concepts Used
+- Lists and dictionaries for storing expense data
+- Conditional statements (if/elif/else) for menu logic
+- Loops (for, while) for data processing
+- Functions for modular and reusable code
+- String operations for searching and formatting
+- Mathematical calculations for totals and percentages
+- Exception handling using try/except blocks
+- File handling with Excel using pandas
+
+ Instructions to Run the Program
+
+ 
+
+
+
+
+
+
+
+ Steps to Run
+1. Download the following files:
+   - `expense_tracker.ipynb`
+   - `expenses.xlsx`
+2. Place both files in the same folder.
+3. Open Jupyter Notebook.
+4. Open `expense_tracker.ipynb`.
+5. Run all cells.
+6. Follow the on-screen menu to use the application.
+
+Input Guidelines
+- Date should be entered in YYYY-MM-DD format or left blank for today’s date.
+- Category examples: food, transport, entertainment, shopping, bills, other.
+- Amount should be numeric (do not include currency symbols).
+- Use menu numbers to navigate through options.
+
+ File Handling Details
+- Data is stored in an Excel file named `expenses.xlsx`.
+- The file is automatically loaded when the program starts.
+- All changes are saved when the user chooses the save and exit option.
+- Columns used: date, category, description, amount, added_on.
+
+Screenshot
+
+
+
+
+
+
+
+
+Author Information
+Name: Ravi s r  
+USN: 1BG24BA101 
+Course: Python Programming  
+Project Title: Personal Expense Tracker  
+Domain: Finance / Budget Management   
+Date: January 2025
+
+
+
